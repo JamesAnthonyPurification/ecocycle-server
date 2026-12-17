@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { GoogleGenAI } from '@google/genai';
 import { env } from '../config/env.js';
 import { Category } from '../models/Category.js';

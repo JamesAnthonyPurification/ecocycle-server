@@ -87,7 +87,7 @@ const collectionRequestSchema = new mongoose.Schema(
     ],
   },
   // optimisticConcurrency: concurrent edits of the same request fail instead of overwriting each other
-  { timestamps: true, optimisticConcurrency: true }
+  { timestamps: true, optimisticConcurrency: true, suppressReservedKeysWarning: true }
 );
 
 collectionRequestSchema.index({ 'customer.id': 1, createdAt: -1 });
