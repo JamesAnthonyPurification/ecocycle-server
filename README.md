@@ -5,7 +5,7 @@ A full-stack platform where **customers** request waste pickups, **admins** appr
 | | |
 |---|---|
 | Live site (client) | _add your Vercel URL_ |
-| Live API (server) | _add your Render/Railway URL_ |
+| Live API (server) | _add your Vercel API URL_ |
 | Client repository | _add GitHub URL_ |
 | Server repository | _add GitHub URL_ |
 
@@ -105,7 +105,8 @@ Test card: `4242 4242 4242 4242`, any future date, any CVC.
 ## Deployment notes
 
 - **Client (Vercel):** set every client env var, with `BETTER_AUTH_URL` = the Vercel URL.
-- **Server (Render/Railway):** set every server env var, with `CLIENT_URL` = the Vercel URL (no trailing slash).
+- **Server (Vercel):** import the server repo as a separate Vercel project. `vercel.json` runs the Express app as a serverless function, and the MongoDB connection is opened on the first request and reused. Set every server env var except `PORT`, with `NODE_ENV=production` and `CLIENT_URL` = the client Vercel URL (no trailing slash).
+- The server still runs as a normal Node process locally (`npm run dev`) or on any Node host (`npm start`).
 - In MongoDB Atlas, allow network access from both hosts.
 - Run the seed once against the production database.
 
