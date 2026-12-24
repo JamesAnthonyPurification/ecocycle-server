@@ -4,10 +4,10 @@ A full-stack platform where **customers** request waste pickups, **admins** appr
 
 | | |
 |---|---|
-| Live site (client) | _add your Vercel URL_ |
-| Live API (server) | _add your Vercel API URL_ |
-| Client repository | _add GitHub URL_ |
-| Server repository | _add GitHub URL_ |
+| Live site (client) | https://ecocycle-client-zeta.vercel.app |
+| Live API (server) | https://ecocycle-server.vercel.app |
+| Client repository | https://github.com/JamesAnthonyPurification/ecocycle-client |
+| Server repository | https://github.com/JamesAnthonyPurification/ecocycle-server |
 
 ## Demo credentials
 
