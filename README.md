@@ -13,9 +13,9 @@ A full-stack platform where **customers** request waste pickups, **admins** appr
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@ecocycle.com | Admin@12345 |
-| Operator | operator@ecocycle.com | Operator@123 |
-| Customer | customer@ecocycle.com | Customer@123 |
+| Admin | admin@ecocycle.com | EcoAdmin#2026Go |
+| Operator | operator@ecocycle.com | EcoOperator#2026Go |
+| Customer | customer@ecocycle.com | EcoCustomer#2026Go |
 
 These are created by `npm run seed -- --demo` (see below). Change the admin password in production.
 

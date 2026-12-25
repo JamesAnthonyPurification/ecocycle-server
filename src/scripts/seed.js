@@ -43,8 +43,8 @@ async function run() {
 
   if (withDemo) {
     console.log('Demo users');
-    await ensureUser({ name: 'Rahim Operator', email: 'operator@ecocycle.com', password: 'Operator@123', phone: '01711111111', role: 'operator' });
-    await ensureUser({ name: 'Karim Customer', email: 'customer@ecocycle.com', password: 'Customer@123', phone: '01722222222', role: 'customer' });
+    await ensureUser({ name: 'Rahim Operator', email: 'operator@ecocycle.com', password: 'EcoOperator#2026Go', phone: '01711111111', role: 'operator' });
+    await ensureUser({ name: 'Karim Customer', email: 'customer@ecocycle.com', password: 'EcoCustomer#2026Go', phone: '01722222222', role: 'customer' });
 
     console.log('Categories');
     const categories = [
